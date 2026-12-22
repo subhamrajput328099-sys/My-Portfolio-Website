@@ -89,7 +89,7 @@ Tips:
 
 ---
 
-## Easy changes
+
 
 - **Colours:** change `--accent: #5B3DF5;` at the top of `css/style.css`.
 - **Store screenshots:** replace the files in `assets/images/projects/`, keeping the same names. Nestura has no screenshot yet, so it shows a live preview. Add `nestura.jpg` (1280 × 800) to replace it.
